@@ -1,0 +1,15 @@
+{
+  "name": "stsai-skills",
+  "owner": {
+	  "name": "stsai-pl",
+	  "url": "https://stsai.pl"
+  },
+  "plugins": [
+    {
+	  "name": "stsai",
+      "source": "./",
+	  "description": "Claude Skills for better agentic coding",
+	  "version": "1.0.0"
+    }
+  ]
+}

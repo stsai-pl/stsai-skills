@@ -1,0 +1,15 @@
+{
+  "name": "stsai",
+  "version": "1.0.0",
+  "description": "Converts requirements analysis into Product Requirements Documents.",
+  "author": {
+    "name": "stsai-pl",
+    "url": "https://stsai.pl"
+  },
+  "repository": "https://github.com/stsai-pl/stsai-skills",
+  "license": "MIT",
+  "keywords": [
+    "PRD",
+	"Requirements"
+  ]
+}
